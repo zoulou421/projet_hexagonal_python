@@ -1,0 +1,12 @@
+# Variables d'environnement — ne jamais versionner
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Base de données locale
+*.db
+
+# Environnement virtuel
+venv/
